@@ -1,0 +1,40 @@
+
+async function askGospelLinkAI() {
+  const question = document.getElementById("gospelQuestion");
+  const answer = document.getElementById("gospelAnswer");
+  const button = document.getElementById("gospelAskButton");
+
+  if (!question.value.trim()) {
+    answer.textContent = "Please enter a Bible question.";
+    return;
+  }
+
+  button.disabled = true;
+  button.textContent = "Preparing your answer...";
+
+  try {
+    const response = await fetch("/api/chat", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify({
+        message: question.value.trim()
+      })
+    });
+
+    const data = await response.json();
+
+    if (!response.ok) {
+      throw new Error(data.error || "AI request failed");
+    }
+
+    answer.textContent = data.answer;
+  } catch (error) {
+    answer.textContent =
+      "Sorry, GOSPEL LINK AI is unavailable. Please try again.";
+  } finally {
+    button.disabled = false;
+    button.textContent = "ASK GOSPEL LINK AI";
+  }
+}
