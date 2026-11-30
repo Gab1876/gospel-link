@@ -1,255 +1,305 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#101b30">
-  <title>GOSPEL LINK | Connect with God's Word</title>
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: Arial, sans-serif;
-      background: #f7f7f5;
-      color: #17243a;
-      line-height: 1.6;
-    }
-    header {
-      background: #101b30;
-      color: white;
-      padding: 20px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 15px;
-    }
-    .logo {
-      color: #e7c477;
-      font-size: 23px;
-      font-weight: bold;
-      letter-spacing: 1px;
-    }
-    nav { display: flex; gap: 15px; flex-wrap: wrap; }
-    nav a {
-      color: white;
-      text-decoration: none;
-      font-size: 14px;
-    }
-    .language button {
-      padding: 8px 12px;
-      border: 1px solid #e7c477;
-      border-radius: 7px;
-      background: transparent;
-      color: white;
-      cursor: pointer;
-    }
-    .hero {
-      background: linear-gradient(135deg, #101b30, #263d60);
-      color: white;
-      text-align: center;
-      padding: 75px 20px;
-    }
-    .hero h1 {
-      font-size: clamp(34px, 7vw, 55px);
-      color: #e7c477;
-      margin-bottom: 15px;
-    }
-    .hero p { max-width: 600px; margin: 0 auto 25px; }
-    .btn {
-      display: inline-block;
-      background: #e7c477;
-      color: #101b30;
-      padding: 12px 22px;
-      border-radius: 8px;
-      text-decoration: none;
-      font-weight: bold;
-      border: none;
-      cursor: pointer;
-    }
-    section { padding: 50px 20px; max-width: 1000px; margin: auto; }
-    h2 { font-size: 28px; margin-bottom: 20px; }
-    .gold { color: #a77b24; }
-    .verse {
-      background: #101b30;
-      color: white;
-      text-align: center;
-      padding: 35px 22px;
-      border-radius: 14px;
-    }
-    .verse blockquote {
-      font-size: 21px;
-      margin: 15px auto;
-      max-width: 650px;
-    }
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 18px;
-    }
-    .card {
-      background: white;
-      border: 1px solid #e5e2da;
-      border-radius: 12px;
-      padding: 23px;
-      box-shadow: 0 4px 15px #00000008;
-    }
-    .card h3 { margin-bottom: 10px; color: #a77b24; }
-    form { display: grid; gap: 13px; }
-    input, textarea, select {
-      width: 100%;
-      padding: 13px;
-      border: 1px solid #ccd1d8;
-      border-radius: 8px;
-      font: inherit;
-      background: white;
-    }
-    textarea { min-height: 110px; resize: vertical; }
-    .notice {
-      background: #fff4d9;
-      padding: 12px;
-      border-radius: 8px;
-      font-size: 13px;
-    }
-    footer {
-      background: #101b30;
-      color: white;
-      text-align: center;
-      padding: 30px 15px;
-    }
-    footer p { margin: 6px; }
-    .hidden { display: none; }
-    @media(max-width: 500px) {
-      header { justify-content: center; }
-      nav { justify-content: center; }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101827">
+<title>GOSPEL LINK | Connecting People Through God's Word</title>
+<style>
+:root {
+  --navy:#101827;
+  --navy2:#18263c;
+  --gold:#d9b66b;
+  --cream:#f7f5ef;
+  --white:#ffffff;
+  --muted:#aeb8c7;
+}
+* { box-sizing:border-box; margin:0; padding:0; }
+html { scroll-behavior:smooth; }
+body {
+  font-family:Arial,sans-serif;
+  background:var(--cream);
+  color:var(--navy);
+  line-height:1.6;
+}
+header {
+  background:var(--navy);
+  color:white;
+  padding:18px 6%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:15px;
+  position:sticky;
+  top:0;
+  z-index:10;
+}
+.logo {
+  font-size:22px;
+  font-weight:900;
+  letter-spacing:2px;
+}
+.logo span { color:var(--gold); }
+nav { display:flex; gap:20px; align-items:center; }
+nav a {
+  color:white;
+  text-decoration:none;
+  font-size:13px;
+}
+.lang {
+  background:var(--gold);
+  color:var(--navy);
+  border:0;
+  padding:9px 12px;
+  border-radius:20px;
+  font-weight:bold;
+}
+.hero {
+  background:linear-gradient(90deg,rgba(10,18,32,.94),rgba(10,18,32,.48)),
+  url('https://images.unsplash.com/photo-1504052434569-70ad5836ab65?w=1600') center/cover;
+  min-height:570px;
+  display:flex;
+  align-items:center;
+  padding:70px 8%;
+  color:white;
+}
+.hero-content { max-width:650px; }
+.eyebrow {
+  color:var(--gold);
+  text-transform:uppercase;
+  letter-spacing:3px;
+  font-size:12px;
+  font-weight:bold;
+}
+.hero h1 {
+  font-size:clamp(40px,8vw,72px);
+  line-height:1.05;
+  margin:20px 0;
+}
+.hero h1 span { color:var(--gold); }
+.hero p { color:#e0e4eb; max-width:500px; }
+.btn {
+  display:inline-block;
+  background:var(--gold);
+  color:var(--navy);
+  text-decoration:none;
+  padding:14px 23px;
+  border-radius:5px;
+  font-weight:bold;
+  margin-top:25px;
+  border:0;
+  cursor:pointer;
+}
+.section { padding:75px 7%; }
+.section-title { text-align:center; margin-bottom:35px; }
+.section-title small { color:#a47d35; letter-spacing:3px; font-weight:bold; }
+.section-title h2 { font-size:34px; margin-top:8px; }
+.verse {
+  background:var(--navy);
+  color:white;
+  border-radius:12px;
+  padding:40px 25px;
+  text-align:center;
+  max-width:850px;
+  margin:auto;
+  border:1px solid var(--gold);
+}
+.verse h2 { color:var(--gold); margin:10px; }
+.verse blockquote { font-size:21px; font-family:Georgia,serif; }
+.verse p { color:var(--muted); margin-top:12px; }
+.cards {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
+}
+.card {
+  background:white;
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow:0 5px 22px rgba(16,24,39,.08);
+  transition:transform .25s;
+}
+.card:hover { transform:translateY(-6px); }
+.card img { width:100%; height:190px; object-fit:cover; }
+.card-content { padding:22px; }
+.card h3 { margin-bottom:8px; }
+.card p { color:#667085; font-size:14px; }
+.card a { color:#98702e; font-weight:bold; text-decoration:none; display:inline-block; margin-top:15px; }
+.request {
+  background:var(--navy);
+  color:white;
+}
+.request .section-title h2 { color:white; }
+.request .section-title p { color:var(--muted); margin-top:8px; }
+.request form {
+  max-width:600px;
+  margin:auto;
+  display:grid;
+  gap:15px;
+}
+.request input,.request textarea,.request select {
+  width:100%;
+  padding:15px;
+  border:1px solid #45536a;
+  background:#1b2940;
+  color:white;
+  border-radius:6px;
+  font:inherit;
+}
+.request textarea { min-height:120px; resize:vertical; }
+.request label { font-size:14px; color:#e5e7eb; }
+.request button { font-size:15px; }
+#formMessage { text-align:center; color:var(--gold); margin-top:15px; }
+footer {
+  background:#09111e;
+  color:white;
+  text-align:center;
+  padding:35px 15px;
+}
+footer strong { color:var(--gold); }
+footer p { color:var(--muted); font-size:13px; margin-top:8px; }
+@media(max-width:750px) {
+  header { padding:15px 5%; flex-wrap:wrap; }
+  nav { order:3; width:100%; justify-content:space-between; gap:8px; }
+  nav a { font-size:12px; }
+  .hero { min-height:510px; padding:55px 7%; }
+  .cards { grid-template-columns:1fr; }
+  .section { padding:55px 6%; }
+  .section-title h2 { font-size:28px; }
+}
+</style>
 </head>
 <body>
 
 <header>
-  <div class="logo">✝ GOSPEL LINK</div>
+  <div class="logo">GOSPEL <span>LINK.</span></div>
   <nav>
     <a href="#home" data-en="Home" data-pt="Início">Home</a>
-    <a href="#verse" data-en="Bible Verse" data-pt="Versículo">Bible Verse</a>
-    <a href="#preaching" data-en="Preaching" data-pt="Pregações">Preaching</a>
-    <a href="#request" data-en="Request" data-pt="Pedidos">Request</a>
+    <a href="#verse" data-en="Bible" data-pt="Bíblia">Bible</a>
+    <a href="#explore" data-en="Explore" data-pt="Explorar">Explore</a>
+    <a href="#request" data-en="Request" data-pt="Pedido">Request</a>
   </nav>
-  <div class="language">
-    <button onclick="setLanguage('en')">EN</button>
-    <button onclick="setLanguage('pt')">PT</button>
-  </div>
+  <button class="lang" id="languageButton" onclick="toggleLanguage()">PT</button>
 </header>
 
 <main>
-  <div class="hero" id="home">
-    <h1>GOSPEL LINK</h1>
-    <p data-en="Connecting People Through God's Word."
-       data-pt="Conectando Pessoas Através da Palavra de Deus.">
-      Connecting People Through God's Word.
-    </p>
-    <a href="#verse" class="btn"
-       data-en="Explore the Word"
-       data-pt="Explorar a Palavra">Explore the Word</a>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="eyebrow" data-en="Faith • Truth • Purpose" data-pt="Fé • Verdade • Propósito">Faith • Truth • Purpose</div>
+    <h1 data-en="LET THE WORD CHANGE YOUR WORLD." data-pt="DEIXA A PALAVRA TRANSFORMAR O TEU MUNDO.">LET THE WORD <span>CHANGE YOUR WORLD.</span></h1>
+    <p data-en="Discover the Bible, understand its message and share the Gospel with the world." data-pt="Descobre a Bíblia, compreende a sua mensagem e partilha o Evangelho com o mundo.">Discover the Bible, understand its message and share the Gospel with the world.</p>
+    <a class="btn" href="#explore" data-en="EXPLORE THE WORD →" data-pt="EXPLORAR A PALAVRA →">EXPLORE THE WORD →</a>
   </div>
+</section>
 
-  <section id="verse">
-    <div class="verse">
-      <p class="gold" data-en="VERSE OF THE DAY"
-         data-pt="VERSÍCULO DO DIA">VERSE OF THE DAY</p>
-      <blockquote>
-        "Be thou an example of the believers, in word, in conversation, in charity, in spirit, in faith, in purity."
-      </blockquote>
-      <strong>1 Timothy 4:12 (KJV)</strong>
-      <p data-en="Let your life inspire others through faith and love."
-         data-pt="Que a tua vida inspire outros através da fé e do amor.">
-        Let your life inspire others through faith and love.
-      </p>
-    </div>
-  </section>
+<section class="section" id="verse">
+  <div class="section-title">
+    <small data-en="DAILY INSPIRATION" data-pt="INSPIRAÇÃO DIÁRIA">DAILY INSPIRATION</small>
+    <h2 data-en="Verse of the Day" data-pt="Versículo do Dia">Verse of the Day</h2>
+  </div>
+  <div class="verse">
+    <div style="color:var(--gold)">✦ TODAY'S SCRIPTURE ✦</div>
+    <h2>1 Timothy 4:12</h2>
+    <blockquote data-en="Let no man despise thy youth; but be thou an example of the believers." data-pt="Ninguém despreze a tua mocidade; mas sê o exemplo dos fiéis.">Let no man despise thy youth; but be thou an example of the believers.</blockquote>
+    <p data-en="Be an example in speech, conduct, love, faith and purity." data-pt="Sê um exemplo na palavra, no procedimento, no amor, na fé e na pureza.">Be an example in speech, conduct, love, faith and purity.</p>
+  </div>
+</section>
 
-  <section id="preaching">
-    <h2 data-en="Grow in God's Word"
-        data-pt="Cresça na Palavra de Deus">Grow in God's Word</h2>
-    <div class="cards">
-      <div class="card">
+<section class="section" id="explore">
+  <div class="section-title">
+    <small data-en="GROW IN FAITH" data-pt="CRESCE NA FÉ">GROW IN FAITH</small>
+    <h2 data-en="Explore the Word" data-pt="Explora a Palavra">Explore the Word</h2>
+  </div>
+  <div class="cards">
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1507692049790-de58290a4334?w=800" alt="Open Bible">
+      <div class="card-content">
         <h3 data-en="Bible Studies" data-pt="Estudos Bíblicos">Bible Studies</h3>
-        <p data-en="Discover biblical teachings and understand Scripture."
-           data-pt="Descubra ensinamentos bíblicos e compreenda as Escrituras.">
-          Discover biblical teachings and understand Scripture.
-        </p>
+        <p data-en="Explore Scripture and discover lessons for everyday life." data-pt="Explora as Escrituras e descobre ensinamentos para o dia a dia.">Explore Scripture and discover lessons for everyday life.</p>
+        <a href="#request" data-en="Explore studies →" data-pt="Explorar estudos →">Explore studies →</a>
       </div>
-      <div class="card">
-        <h3 data-en="Preaching Plans" data-pt="Planos de Pregação">Preaching Plans</h3>
-        <p data-en="Explore preaching topics, outlines and related Bible verses."
-           data-pt="Explore temas de pregação, esboços e versículos relacionados.">
-          Explore preaching topics, outlines and related Bible verses.
-        </p>
+    </article>
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1438232992991-995b7058bbb3?w=800" alt="Church">
+      <div class="card-content">
+        <h3 data-en="Sermon Plans" data-pt="Planos de Pregação">Sermon Plans</h3>
+        <p data-en="Find inspiration and prepare meaningful Bible messages." data-pt="Encontra inspiração e prepara mensagens bíblicas com significado.">Find inspiration and prepare meaningful Bible messages.</p>
+        <a href="#request" data-en="Request a plan →" data-pt="Pedir um plano →">Request a plan →</a>
       </div>
-      <div class="card">
-        <h3 data-en="Video Messages" data-pt="Vídeos de Pregação">Video Messages</h3>
-        <p data-en="Watch and share messages of faith and encouragement."
-           data-pt="Assista e partilhe mensagens de fé e encorajamento.">
-          Watch and share messages of faith and encouragement.
-        </p>
+    </article>
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800" alt="Worship">
+      <div class="card-content">
+        <h3 data-en="Video Messages" data-pt="Mensagens em Vídeo">Video Messages</h3>
+        <p data-en="Discover messages that encourage faith and spiritual growth." data-pt="Descobre mensagens que fortalecem a fé e o crescimento espiritual.">Discover messages that encourage faith and spiritual growth.</p>
+        <a href="#request" data-en="Discover more →" data-pt="Descobrir mais →">Discover more →</a>
       </div>
-    </div>
-  </section>
+    </article>
+  </div>
+</section>
 
-  <section id="request">
-    <h2 data-en="Request a Preaching Plan"
-        data-pt="Solicitar um Plano de Pregação">Request a Preaching Plan</h2>
-    <p data-en="Send us a Bible verse or topic. Our team can prepare a preaching plan for review."
-       data-pt="Envie-nos um versículo ou tema bíblico. A nossa equipa poderá preparar um plano de pregação para revisão.">
-      Send us a Bible verse or topic. Our team can prepare a preaching plan for review.
-    </p>
-    <br>
-    <form id="requestForm">
-      <input id="name" required placeholder="Your name / Seu nome">
-      <input id="contact" required placeholder="Your email or WhatsApp">
-      <select id="type">
-        <option value="Bible verse">Bible verse / Versículo bíblico</option>
-        <option value="Preaching plan">Preaching plan / Plano de pregação</option>
-        <option value="Bible explanation">Bible explanation / Explicação bíblica</option>
-      </select>
-      <textarea id="message" required
-        placeholder="Write your verse or topic / Escreva o seu versículo ou tema"></textarea>
-      <p class="notice" data-en="Requests will be connected to our ministry system in a future update."
-         data-pt="Os pedidos serão ligados ao sistema do ministério numa atualização futura.">
-        Requests will be connected to our ministry system in a future update.
-      </p>
-      <button class="btn" type="submit"
-        data-en="Prepare My Request"
-        data-pt="Preparar o Meu Pedido">Prepare My Request</button>
-    </form>
-    <p id="formMessage" aria-live="polite"></p>
-  </section>
+<section class="section request" id="request">
+  <div class="section-title">
+    <small data-en="WE WANT TO HEAR FROM YOU" data-pt="QUEREMOS OUVIR-TE">WE WANT TO HEAR FROM YOU</small>
+    <h2 data-en="Request a Bible Message" data-pt="Pede uma Mensagem Bíblica">Request a Bible Message</h2>
+    <p data-en="Share a Bible verse or topic you'd like us to explore." data-pt="Partilha um versículo ou tema que gostarias que explorássemos.">Share a Bible verse or topic you'd like us to explore.</p>
+  </div>
+  <form id="requestForm">
+    <label for="name" data-en="Your name" data-pt="O teu nome">Your name</label>
+    <input id="name" required placeholder="Your name">
+    <label for="verseInput" data-en="Bible verse (optional)" data-pt="Versículo bíblico (opcional)">Bible verse (optional)</label>
+    <input id="verseInput" placeholder="Example: John 3:16">
+    <label for="topic" data-en="Topic (optional)" data-pt="Tema (opcional)">Topic (optional)</label>
+    <input id="topic" placeholder="Example: Faith, Prayer, Hope">
+    <label for="details" data-en="Your message (optional)" data-pt="A tua mensagem (opcional)">Your message (optional)</label>
+    <textarea id="details" placeholder="Tell us what you would like to learn..."></textarea>
+    <button class="btn" type="submit" data-en="SUBMIT REQUEST →" data-pt="ENVIAR PEDIDO →">SUBMIT REQUEST →</button>
+  </form>
+  <p id="formMessage" aria-live="polite"></p>
+</section>
 </main>
 
 <footer>
-  <div class="logo">GOSPEL LINK ✝</div>
-  <p data-en="Connecting People Through God's Word."
-     data-pt="Conectando Pessoas Através da Palavra de Deus.">
-    Connecting People Through God's Word.
-  </p>
-  <p>© 2026 GOSPEL LINK</p>
+  <div class="logo">GOSPEL <span>LINK.</span></div>
+  <p data-en="Connecting People Through God's Word." data-pt="Conectando Pessoas Através da Palavra de Deus.">Connecting People Through God's Word.</p>
+  <p>© 2026 GOSPEL LINK. <span data-en="All rights reserved." data-pt="Todos os direitos reservados.">All rights reserved.</span></p>
 </footer>
 
 <script>
-  function setLanguage(lang) {
-    document.documentElement.lang = lang;
-    document.querySelectorAll('[data-en]').forEach(element => {
-      element.textContent = element.dataset[lang];
-    });
+let currentLanguage = "en";
+
+function toggleLanguage() {
+  currentLanguage = currentLanguage === "en" ? "pt" : "en";
+  document.documentElement.lang = currentLanguage;
+  document.querySelectorAll("[data-en]").forEach(element => {
+    element.textContent = element.dataset[currentLanguage];
+  });
+  document.getElementById("languageButton").textContent =
+    currentLanguage === "en" ? "PT" : "EN";
+}
+
+document.getElementById("requestForm").addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  const verse = document.getElementById("verseInput").value.trim();
+  const topic = document.getElementById("topic").value.trim();
+  const message = document.getElementById("formMessage");
+
+  if (!verse && !topic) {
+    message.textContent = currentLanguage === "en"
+      ? "Please enter a Bible verse, a topic, or both."
+      : "Por favor, indica um versículo, um tema ou ambos.";
+    return;
   }
 
-  document.getElementById('requestForm').addEventListener('submit', function(event) {
-    event.preventDefault();
-    document.getElementById('formMessage').textContent =
-      'Thank you! The request form is a preview and is not connected to a server yet.';
-  });
-</script>
+  message.textContent = currentLanguage === "en"
+    ? "Thank you! This is a design preview. Requests are not yet being sent or saved."
+    : "Obrigado! Esta é uma demonstração. Os pedidos ainda não estão a ser enviados ou guardados.";
 
+  this.reset();
+});
+</script>
 </body>
 </html>
-
